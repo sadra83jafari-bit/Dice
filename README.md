@@ -17,7 +17,7 @@
 - JavaScript
 
 **نکته:** این پروژه با هدف تمرین و تقویت مهارت‌های JavaScript ساخته شده است. نسخه 1.0 هنوز ریسپانسیو نیست.
-این پروژه را انلاین مشاهده کنید ()
+این پروژه را انلاین مشاهده کنید(https://sadra83jafari-bit.github.io/Dice/)
 # 🎲 Two-Player Dice Game – Version 1.0
 
 This is a two-player dice game built using HTML, CSS, and JavaScript.
@@ -37,4 +37,4 @@ Two players can take turns rolling the dice and compete by collecting points.
 - JavaScript
 
 **Note:** This project was developed to practice and improve JavaScript skills. Version 1.0 is not responsive yet.
-View the Project Online ()
+View the Project Online (https://sadra83jafari-bit.github.io/Dice/)
